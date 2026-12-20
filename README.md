@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-The RACE RESULT REST interface allows retrieval of data from systems uploading to RACE RESULT servers, including RACE RESULT decoders that upload via TCP and Track Boxes, and supports remote control commands sent to decoders. Communication with the REST API requires API keys for the Customer ID being accessed.
+RACE RESULT provides a comprehensive timing and scoring solution for sports events, offering hardware such as transponders and race numbers, as well as software for online registration, results processing, and live tracking. The REST API enables retrieval of uploaded timing data, remote control of decoders and track boxes, and integration with third‑party systems. Access requires API keys tied to a customer account, and the service supports multi‑language documentation and global deployment across more than 120 countries.
 
 **Areas:** Race Timing · Decoder · Sports · Hardware · Race Results
 
@@ -84,46 +84,48 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Race Result Domain Security](https://apis.io/security/race-result/race-result-domain-security/)
+- [RACE RESULT Domain Security](https://apis.io/security/race-result/race-result-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Race Result Plans Pricing](https://apis.io/plans/race-result/race-result-plans-pricing/)
+- [RACE RESULT Plans Pricing](https://apis.io/plans/race-result/race-result-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Race Result Rate Limits](https://apis.io/rate-limits/race-result/race-result-rate-limits/)
+- [RACE RESULT Rate Limits](https://apis.io/rate-limits/race-result/race-result-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Race Result Finops](https://apis.io/finops/race-result/race-result-finops/)
+- [RACE RESULT Finops](https://apis.io/finops/race-result/race-result-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://raceresult.com)
+- [Getting started](https://www.raceresult.com/en-us/support/index)
+- [Sign up](https://www.raceresult.com/en-us/newshop/register)
 - [Blog](https://www.raceresult.com/en-us/company/news)
 - [GitHub](https://github.com/raceresult)
 
 ## API Evangelist rating
 
-**Kin Score 9.7** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 8.7** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 11.9 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
 **Agent readiness 0.6** — human-only
 
@@ -148,8 +150,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/race-result/](https://apis.io/providers/race-result/).
 
